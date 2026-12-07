@@ -13,11 +13,11 @@
     "reviews:fetch": "node scripts/fetch-google-reviews.mjs"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
     "@formspree/ajax": "^1.1.5",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "tailwindcss": "^4.0.0"
   },
   "devDependencies": {
